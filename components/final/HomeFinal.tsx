@@ -45,7 +45,6 @@ export default function HomeFinal() {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
 
-  // Auto-advance hero slides every 5 seconds per client specification
   useEffect(() => {
     if (isPaused) return;
     const timer = setInterval(() => {
@@ -56,6 +55,28 @@ export default function HomeFinal() {
 
   return (
     <div className="final-home-container" style={{ backgroundColor: '#ffffff', minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
+      {/* Top Year & Location Metadata Strip */}
+      <div
+        style={{
+          width: '100%',
+          maxWidth: '1440px',
+          margin: '0 auto',
+          display: 'flex',
+          justifyContent: 'space-between',
+          alignItems: 'center',
+          padding: '12px clamp(1.5rem, 4vw, 4rem)',
+          borderBottom: '1px solid #eeeeee',
+          fontFamily: "var(--font-mono, 'Space Mono', monospace)",
+          fontSize: '0.78rem',
+          letterSpacing: '0.12em',
+          textTransform: 'uppercase',
+          color: '#444444',
+        }}
+      >
+        <span>2026</span>
+        <span>Mumbai</span>
+      </div>
+
       {/* Hero Section Covering the Screen with Monolithic Typography */}
       <section className="hero-section" aria-label="Studio Overview" style={{ paddingTop: 0, width: '100%', flex: '1 0 auto' }}>
         {/* Full-Width Image Banner covering the screen */}
@@ -63,8 +84,8 @@ export default function HomeFinal() {
           style={{
             position: 'relative',
             width: '100%',
-            height: 'calc(100vh - 145px)',
-            minHeight: '580px',
+            height: 'calc(100vh - 190px)',
+            minHeight: '540px',
             backgroundColor: '#0c0e12',
             overflow: 'hidden',
           }}
@@ -100,7 +121,7 @@ export default function HomeFinal() {
             </div>
           ))}
 
-          {/* Dark Atmospheric Gradient Overlay (adapted from reference concept) */}
+          {/* Dark Atmospheric Gradient Overlay */}
           <div
             style={{
               position: 'absolute',
@@ -112,7 +133,7 @@ export default function HomeFinal() {
             }}
           />
 
-          {/* Monolithic Typography Overlay (adapted from reference concept, without search bar) */}
+          {/* Monolithic Typography Overlay */}
           <div
             style={{
               position: 'absolute',
@@ -126,7 +147,6 @@ export default function HomeFinal() {
               pointerEvents: 'none',
             }}
           >
-            {/* 3-Line Headline Statement */}
             <h1
               style={{
                 fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', 'Helvetica Neue', Arial, sans-serif",
@@ -145,23 +165,22 @@ export default function HomeFinal() {
             >
               <span style={{ whiteSpace: 'nowrap' }}>DESIGN FOR PEOPLE +</span>
               <span>TRANSFORMATIVE</span>
-              <span style={{ color: '#c92a2a' }}>HABITATS.</span>
+              <span style={{ color: '#c92a2a' }}>HABITATS</span>
             </h1>
 
-            {/* Subtitle adapting 2-line description */}
             <p
               style={{
                 fontFamily: "var(--font-mono, 'Space Mono', monospace)",
-                fontSize: 'clamp(0.88rem, 1.35vw, 1.05rem)',
-                color: 'rgba(255, 255, 255, 0.78)',
+                fontSize: 'clamp(0.92rem, 1.4vw, 1.12rem)',
+                color: 'rgba(255, 255, 255, 0.88)',
                 lineHeight: 1.6,
                 margin: 0,
-                maxWidth: '520px',
-                letterSpacing: '0.02em',
+                letterSpacing: '0.16em',
+                textTransform: 'uppercase',
+                fontWeight: 700,
               }}
             >
-              Spatial research, architectural restraint, and human-centered environments.
-              A curated monograph of transformative built forms and civic public pauses.
+              FORM FOLLOWS PEOPLE
             </p>
           </div>
 
@@ -214,7 +233,7 @@ export default function HomeFinal() {
           </div>
         </div>
 
-        {/* Right below the images: Left lines and Right lines (Preserved from Image 2) */}
+        {/* Bottom Metadata Strip */}
         <div
           style={{
             width: '100%',
@@ -229,81 +248,82 @@ export default function HomeFinal() {
             gap: '1.25rem',
           }}
         >
-          {/* Left side: Copyright info with logo */}
-            <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-              <div
-                style={{
-                  width: '28px',
-                  height: '28px',
-                  borderRadius: '50%',
-                  border: '1.5px solid #111111',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  fontFamily: "var(--font-mono, 'Space Mono', monospace)",
-                  fontSize: '0.85rem',
-                  fontWeight: 700,
-                  color: '#111111',
-                  lineHeight: 1,
-                  flexShrink: 0,
-                }}
-              >
-                C
-              </div>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
-                <div
-                  style={{
-                    fontFamily: "var(--font-mono, 'Space Mono', monospace)",
-                    fontSize: '0.78rem',
-                    fontWeight: 600,
-                    letterSpacing: '0.18em',
-                    color: '#111111',
-                    textTransform: 'uppercase',
-                  }}
-                >
-                  COPYRIGHT
-                </div>
-                <div
-                  style={{
-                    fontFamily: "var(--font-mono, 'Space Mono', monospace)",
-                    fontSize: '0.74rem',
-                    letterSpacing: '0.04em',
-                    color: '#666666',
-                  }}
-                >
-                  All Rights Reserved
-                </div>
-              </div>
+          {/* Left side: Copyright */}
+          <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+            <div
+              style={{
+                width: '28px',
+                height: '28px',
+                borderRadius: '50%',
+                border: '1.5px solid #111111',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                fontFamily: "var(--font-mono, 'Space Mono', monospace)",
+                fontSize: '0.85rem',
+                fontWeight: 700,
+                color: '#111111',
+                lineHeight: 1,
+                flexShrink: 0,
+              }}
+            >
+              ©
             </div>
-
-            {/* Right side: Studio De.PTH first statement */}
-            <div style={{ textAlign: 'right' }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
               <div
                 style={{
-                  fontFamily: "var(--font-typewriter, 'Courier Prime', monospace)",
-                  fontSize: '1.05rem',
-                  fontWeight: 700,
+                  fontFamily: "var(--font-mono, 'Space Mono', monospace)",
+                  fontSize: '0.78rem',
+                  fontWeight: 600,
                   letterSpacing: '0.12em',
-                  textTransform: 'uppercase',
                   color: '#111111',
+                  textTransform: 'uppercase',
                 }}
               >
-                STUDIO <span style={{ color: '#941B1B' }}>D<span className="brand-e">e</span>.</span>PTH
+                ©Studio De.PTH. All rights reserved.
               </div>
               <div
                 style={{
                   fontFamily: "var(--font-mono, 'Space Mono', monospace)",
-                  fontSize: '0.82rem',
-                  letterSpacing: '0.06em',
+                  fontSize: '0.74rem',
+                  letterSpacing: '0.08em',
                   color: '#666666',
-                  marginTop: '3px',
+                  textTransform: 'uppercase',
                 }}
               >
-                Design for People + Transformative Habitats
+                FORM FOLLOWS PEOPLE
               </div>
             </div>
           </div>
-        </section>
-      </div>
+
+          {/* Right side: Practice Disciplines */}
+          <div style={{ textAlign: 'right' }}>
+            <div
+              style={{
+                fontFamily: "var(--font-typewriter, 'Courier Prime', monospace)",
+                fontSize: '1.05rem',
+                fontWeight: 700,
+                letterSpacing: '0.12em',
+                textTransform: 'uppercase',
+                color: '#111111',
+              }}
+            >
+              STUDIO <span style={{ color: '#941B1B' }}>D<span className="brand-e">e</span>.</span>PTH
+            </div>
+            <div
+              style={{
+                fontFamily: "var(--font-mono, 'Space Mono', monospace)",
+                fontSize: '0.82rem',
+                letterSpacing: '0.06em',
+                color: '#666666',
+                marginTop: '3px',
+              }}
+            >
+              Urban Design | Architecture | Interior Design
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
   );
 }

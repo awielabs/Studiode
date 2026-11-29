@@ -15,7 +15,7 @@ export default function ContactFinal() {
       }}
     >
       <div className="container">
-        {/* Title from Final Concept */}
+        {/* Title */}
         <div style={{ marginBottom: '40px' }}>
           <h1
             style={{
@@ -27,7 +27,7 @@ export default function ContactFinal() {
               margin: '0 0 0.5rem 0',
             }}
           >
-            Let’s Talk Design
+            Let’s Talk Design!
           </h1>
           <p
             style={{
@@ -39,13 +39,13 @@ export default function ContactFinal() {
               margin: 0,
             }}
           >
-            Direct communication for commissions, consultations and spatial research
+            Let’s create meaningful spaces together.
           </p>
         </div>
 
-        {/* Concept 2 Square Grid Panels */}
+        {/* Contact Grid Panels */}
         <div className="demo02-contact-grid">
-          {/* Left Column: Direct Inquiries Square Panel */}
+          {/* Left Column: Direct Inquiries Panel */}
           <div className="demo02-contact-panel">
             <div className="demo02-panel-head">
               <span className="demo02-red-mark">■</span>
@@ -53,20 +53,7 @@ export default function ContactFinal() {
             </div>
 
             <div className="demo02-panel-content">
-              <p
-                style={{
-                  fontFamily: "var(--font-typewriter, 'Courier Prime', monospace)",
-                  fontSize: '0.98rem',
-                  color: '#444444',
-                  lineHeight: 1.7,
-                  marginBottom: '24px',
-                }}
-              >
-                We accept a limited number of spatial and architectural commissions each year to ensure
-                rigorous design investigation, environmental responsiveness, and meticulous detailing.
-              </p>
-
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '22px' }}>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '26px' }}>
                 <div>
                   <div
                     style={{
@@ -76,22 +63,34 @@ export default function ContactFinal() {
                       textTransform: 'uppercase',
                       color: '#941B1B',
                       fontWeight: 700,
-                      marginBottom: '8px',
+                      marginBottom: '6px',
                     }}
                   >
-                    GENERAL INQUIRIES:
+                    GENERAL ENQUIRIES:
                   </div>
                   <a
-                    href="mailto:hello@studiodepth.com"
+                    href="mailto:studiode.pthindia@gmail.com"
                     className="demo02-contact-email"
                     style={{
                       fontFamily: "var(--font-typewriter, 'Courier Prime', monospace)",
-                      fontSize: 'clamp(1.15rem, 2vw, 1.45rem)',
+                      fontSize: 'clamp(1.05rem, 1.8vw, 1.35rem)',
                       fontWeight: 700,
+                      wordBreak: 'break-word',
                     }}
                   >
-                    hello@studiodepth.com
+                    studiode.pthindia@gmail.com
                   </a>
+                  <p
+                    style={{
+                      fontFamily: "var(--font-typewriter, 'Courier Prime', monospace)",
+                      fontSize: '0.88rem',
+                      color: '#555555',
+                      lineHeight: 1.6,
+                      margin: '8px 0 0 0',
+                    }}
+                  >
+                    We welcome enquiries regarding urban design initiatives, architectural or interior design projects and collaborative opportunities.
+                  </p>
                 </div>
 
                 <div>
@@ -103,28 +102,68 @@ export default function ContactFinal() {
                       textTransform: 'uppercase',
                       color: '#941B1B',
                       fontWeight: 700,
-                      marginBottom: '8px',
+                      marginBottom: '6px',
                     }}
                   >
-                    CAREERS & INTERNSHIPS:
+                    CAREERS & ACADEMIC INTERNSHIPS:
                   </div>
                   <a
-                    href="mailto:careers@studiodepth.com"
+                    href="mailto:careersatstudiode.pth@gmail.com"
                     className="demo02-contact-email"
                     style={{
                       fontFamily: "var(--font-typewriter, 'Courier Prime', monospace)",
-                      fontSize: 'clamp(1.15rem, 2vw, 1.45rem)',
+                      fontSize: 'clamp(1.05rem, 1.8vw, 1.35rem)',
                       fontWeight: 700,
+                      wordBreak: 'break-word',
                     }}
                   >
-                    careers@studiodepth.com
+                    careersatstudiode.pth@gmail.com
+                  </a>
+                  <p
+                    style={{
+                      fontFamily: "var(--font-typewriter, 'Courier Prime', monospace)",
+                      fontSize: '0.88rem',
+                      color: '#555555',
+                      lineHeight: 1.6,
+                      margin: '8px 0 0 0',
+                    }}
+                  >
+                    Portfolios (PDF under 10MB) for architects, urban designers and architectural interns.
+                  </p>
+                </div>
+
+                <div>
+                  <div
+                    style={{
+                      fontFamily: "var(--font-mono, 'Space Mono', monospace)",
+                      fontSize: '0.72rem',
+                      letterSpacing: '0.12em',
+                      textTransform: 'uppercase',
+                      color: '#941B1B',
+                      fontWeight: 700,
+                      marginBottom: '6px',
+                    }}
+                  >
+                    VENDORS & SUPPLIERS:
+                  </div>
+                  <a
+                    href="mailto:connectatstudiode.pth@gmail.com"
+                    className="demo02-contact-email"
+                    style={{
+                      fontFamily: "var(--font-typewriter, 'Courier Prime', monospace)",
+                      fontSize: 'clamp(1.05rem, 1.8vw, 1.35rem)',
+                      fontWeight: 700,
+                      wordBreak: 'break-word',
+                    }}
+                  >
+                    connectatstudiode.pth@gmail.com
                   </a>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Right Column: Square Map Panel */}
+          {/* Right Column: Map Panel */}
           <div className="demo02-contact-panel">
             <div className="demo02-panel-head">
               <span className="demo02-red-mark">■</span>
