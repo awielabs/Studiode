@@ -2,7 +2,6 @@
 
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { usePathname } from 'next/navigation';
-import Image from 'next/image';
 
 export default function LoadingScreen() {
   const pathname = usePathname();
@@ -68,27 +67,14 @@ export default function LoadingScreen() {
       aria-hidden="true"
     >
       <div className="loading-logo-box">
-        <Image
-          src="/logo/studio_depth_logo.svg"
-          alt="Studio De.PTH"
-          width={280}
-          height={198}
-          priority
-          className="loading-logo-img loading-logo-img-final"
-          style={{
-            width: '280px',
-            height: 'auto',
-            maxWidth: '85vw',
-          }}
-        />
         <div
           className="loading-title"
           style={{
-            fontSize: '1.4rem',
-            letterSpacing: '0.14em',
-            marginTop: '1.2rem',
+            fontSize: 'clamp(1.6rem, 5vw, 2.6rem)',
+            letterSpacing: '0.18em',
             fontFamily: "var(--font-typewriter, 'Courier Prime', monospace)",
             fontWeight: 700,
+            textAlign: 'center',
           }}
         >
           STUDIO <span style={{ color: '#941B1B' }}>D<span className="brand-e">e</span>.</span>PTH
