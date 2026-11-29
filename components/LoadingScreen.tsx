@@ -28,7 +28,6 @@ export default function LoadingScreen() {
 
   useEffect(() => {
     startLoader();
-
     return () => {
       if (timerRef.current) clearTimeout(timerRef.current);
       if (exitTimerRef.current) clearTimeout(exitTimerRef.current);
@@ -39,7 +38,6 @@ export default function LoadingScreen() {
     const handleDocumentClick = (e: MouseEvent) => {
       const target = (e.target as HTMLElement).closest('a');
       if (!target) return;
-
       const href = target.getAttribute('href');
       if (
         href &&
@@ -52,11 +50,8 @@ export default function LoadingScreen() {
         startLoader();
       }
     };
-
     document.addEventListener('click', handleDocumentClick, true);
-    return () => {
-      document.removeEventListener('click', handleDocumentClick, true);
-    };
+    return () => document.removeEventListener('click', handleDocumentClick, true);
   }, [pathname, startLoader]);
 
   if (!visible) return null;
@@ -67,17 +62,37 @@ export default function LoadingScreen() {
       aria-hidden="true"
     >
       <div className="loading-logo-box">
+        {/* Text only — no image */}
         <div
-          className="loading-title"
           style={{
-            fontSize: 'clamp(1.6rem, 5vw, 2.6rem)',
-            letterSpacing: '0.18em',
-            fontFamily: "var(--font-typewriter, 'Courier Prime', monospace)",
+            fontFamily: "var(--font-typewriter, 'Courier Prime', 'Courier New', monospace)",
+            fontSize: 'clamp(2rem, 6vw, 3.6rem)',
             fontWeight: 700,
+            letterSpacing: '0.18em',
+            textTransform: 'uppercase',
+            color: '#111111',
+            lineHeight: 1.1,
             textAlign: 'center',
           }}
         >
-          STUDIO <span style={{ color: '#941B1B' }}>D<span className="brand-e">e</span>.</span>PTH
+          STUDIO{' '}
+          <span style={{ color: '#941B1B' }}>
+            D<span style={{ textTransform: 'lowercase' }}>e</span>.
+          </span>
+          PTH
+        </div>
+        <div
+          style={{
+            fontFamily: "var(--font-mono, 'Space Mono', monospace)",
+            fontSize: 'clamp(0.68rem, 1.4vw, 0.88rem)',
+            letterSpacing: '0.22em',
+            textTransform: 'uppercase',
+            color: '#888888',
+            marginTop: '1rem',
+            textAlign: 'center',
+          }}
+        >
+          Design for People + Transformative Habitats
         </div>
       </div>
     </div>

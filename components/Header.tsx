@@ -23,9 +23,7 @@ export default function Header() {
   ];
 
   const isActive = (href: string) => {
-    if (href === '/') {
-      return pathname === '/';
-    }
+    if (href === '/') return pathname === '/';
     return pathname.startsWith(href);
   };
 
@@ -34,18 +32,35 @@ export default function Header() {
   return (
     <header className="site-header header-demo-final">
       <div className="container header-inner">
-        <Link href="/" className="brand-link" onClick={closeMenu}>
+        {/* Brand / Logo */}
+        <Link href="/" className="brand-link" onClick={closeMenu} style={{ display: 'flex', alignItems: 'center', gap: '14px', textDecoration: 'none' }}>
+          {/* Logo image — bigger & prominent */}
           <Image
             src="/logo/studio_depth_logo.svg"
-            alt="Studio De.PTH"
-            width={110}
-            height={78}
+            alt="Studio De.PTH Logo"
+            width={96}
+            height={68}
             priority
             className="brand-logo-img brand-logo-img-final"
-            style={{ height: '76px', width: 'auto', maxHeight: '78px' }}
+            style={{ height: '68px', width: 'auto' }}
           />
-          <span className="brand-title brand-title-final" style={{ fontSize: '1.25rem', letterSpacing: '0.12em' }}>
-            STUDIO <span style={{ color: '#941B1B' }}>D<span className="brand-e">e</span>.</span>PTH
+          {/* Brand text */}
+          <span
+            style={{
+              fontFamily: "var(--font-typewriter, 'Courier Prime', monospace)",
+              fontSize: '1.45rem',
+              fontWeight: 700,
+              letterSpacing: '0.14em',
+              textTransform: 'uppercase',
+              color: '#111111',
+              lineHeight: 1,
+            }}
+          >
+            STUDIO{' '}
+            <span style={{ color: '#941B1B' }}>
+              D<span className="brand-e">e</span>.
+            </span>
+            PTH
           </span>
         </Link>
 
