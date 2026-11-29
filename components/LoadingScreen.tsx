@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { usePathname } from 'next/navigation';
+import Image from 'next/image';
 
 export default function LoadingScreen() {
   const pathname = usePathname();
@@ -13,10 +14,8 @@ export default function LoadingScreen() {
   const startLoader = useCallback(() => {
     if (timerRef.current) clearTimeout(timerRef.current);
     if (exitTimerRef.current) clearTimeout(exitTimerRef.current);
-
     setVisible(true);
     setFadingOut(false);
-
     timerRef.current = setTimeout(() => {
       setFadingOut(true);
       exitTimerRef.current = setTimeout(() => {
@@ -62,38 +61,19 @@ export default function LoadingScreen() {
       aria-hidden="true"
     >
       <div className="loading-logo-box">
-        {/* Text only — no image */}
-        <div
+        {/* Logo only — no text */}
+        <Image
+          src="/logo/studio_depth_logo.svg"
+          alt="Studio De.PTH"
+          width={320}
+          height={226}
+          priority
           style={{
-            fontFamily: "var(--font-typewriter, 'Courier Prime', 'Courier New', monospace)",
-            fontSize: 'clamp(2rem, 6vw, 3.6rem)',
-            fontWeight: 700,
-            letterSpacing: '0.18em',
-            textTransform: 'uppercase',
-            color: '#111111',
-            lineHeight: 1.1,
-            textAlign: 'center',
+            width: '320px',
+            height: 'auto',
+            maxWidth: '75vw',
           }}
-        >
-          STUDIO{' '}
-          <span style={{ color: '#941B1B' }}>
-            D<span style={{ textTransform: 'lowercase' }}>e</span>.
-          </span>
-          PTH
-        </div>
-        <div
-          style={{
-            fontFamily: "var(--font-mono, 'Space Mono', monospace)",
-            fontSize: 'clamp(0.68rem, 1.4vw, 0.88rem)',
-            letterSpacing: '0.22em',
-            textTransform: 'uppercase',
-            color: '#888888',
-            marginTop: '1rem',
-            textAlign: 'center',
-          }}
-        >
-          Design for People + Transformative Habitats
-        </div>
+        />
       </div>
     </div>
   );
