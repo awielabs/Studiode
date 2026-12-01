@@ -55,28 +55,6 @@ export default function HomeFinal() {
 
   return (
     <div className="final-home-container" style={{ backgroundColor: '#ffffff', minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
-      {/* Top Year & Location Metadata Strip */}
-      <div
-        style={{
-          width: '100%',
-          maxWidth: '1440px',
-          margin: '0 auto',
-          display: 'flex',
-          justifyContent: 'space-between',
-          alignItems: 'center',
-          padding: '12px clamp(1.5rem, 4vw, 4rem)',
-          borderBottom: '1px solid #eeeeee',
-          fontFamily: "var(--font-mono, 'Space Mono', monospace)",
-          fontSize: '0.78rem',
-          letterSpacing: '0.12em',
-          textTransform: 'uppercase',
-          color: '#444444',
-        }}
-      >
-        <span>2026</span>
-        <span>Mumbai</span>
-      </div>
-
       {/* Hero Section Covering the Screen with Monolithic Typography */}
       <section className="hero-section" aria-label="Studio Overview" style={{ paddingTop: 0, width: '100%', flex: '1 0 auto' }}>
         {/* Full-Width Image Banner covering the screen */}
@@ -143,17 +121,17 @@ export default function HomeFinal() {
               flexDirection: 'column',
               justifyContent: 'center',
               padding: 'clamp(2.5rem, 6vw, 6rem)',
-              maxWidth: '840px',
+              maxWidth: '960px',
               pointerEvents: 'none',
             }}
           >
             <h1
               style={{
-                fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', 'Helvetica Neue', Arial, sans-serif",
-                fontSize: 'clamp(2.2rem, 4.8vw, 4.4rem)',
-                fontWeight: 800,
-                lineHeight: 1.05,
-                letterSpacing: '-0.02em',
+                fontFamily: "var(--font-typewriter, 'Courier Prime', monospace)",
+                fontSize: 'clamp(1.65rem, 4.1vw, 3.8rem)',
+                fontWeight: 700,
+                lineHeight: 1.08,
+                letterSpacing: '0.01em',
                 textTransform: 'uppercase',
                 color: '#ffffff',
                 margin: 0,

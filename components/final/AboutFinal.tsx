@@ -65,7 +65,7 @@ export default function AboutFinal() {
           <div className="about-final-sidebar-wrapper">
             <aside className="about-final-sidebar" aria-label="About Page Sections">
               <div className="about-sidebar-header">
-                <span className="about-sidebar-header-icon">§</span>
+                <span className="about-sidebar-header-icon">S</span>
                 <span className="about-sidebar-header-title">SECTIONS</span>
               </div>
               <ul className="about-final-sidebar-list">

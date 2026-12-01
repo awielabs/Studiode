@@ -36,9 +36,14 @@ function ProjectsFinalContent() {
     router.push('/projects', { scroll: false });
   };
 
-  const typologies = ['All', 'Cultural', 'Residential', 'Hospitality', 'Installation'];
+  const uniqueProjects = PROJECTS.filter(
+    (project, index, self) =>
+      self.findIndex((p) => p.mainImage === project.mainImage) === index
+  );
 
-  const filteredProjects = PROJECTS.filter((project) => {
+  const typologies = ['All', ...Array.from(new Set(uniqueProjects.map((p) => p.typology)))];
+
+  const filteredProjects = uniqueProjects.filter((project) => {
     return selectedTypology === 'All' || project.typology === selectedTypology;
   });
 

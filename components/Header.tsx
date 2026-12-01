@@ -36,9 +36,9 @@ export default function Header() {
         <Link href="/" className="brand-link" onClick={closeMenu} style={{ display: 'flex', alignItems: 'center', gap: '14px', textDecoration: 'none' }}>
           {/* Logo image — bigger & prominent */}
           <Image
-            src="/logo/studio_depth_logo.svg"
+            src="/logo/studio-depth-nav-logo.svg"
             alt="Studio De.PTH Logo"
-            width={96}
+            width={113}
             height={68}
             priority
             className="brand-logo-img brand-logo-img-final"
