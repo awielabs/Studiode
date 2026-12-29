@@ -2,7 +2,7 @@ export interface Project {
   id: string;
   title: string;
   slug: string;
-  typology: 'Residential' | 'Commercial' | 'Hospitality' | 'Cultural' | 'Institutional' | 'Interior';
+  typology: 'Urban Design' | 'Residential' | 'Commercial' | 'Hospitality' | 'Cultural' | 'Institutional' | 'Interior';
   location: 'Mumbai' | 'Pune' | 'Goa' | 'Alibaug' | 'Bengaluru';
   year: string;
   area: string;
@@ -21,6 +21,7 @@ export interface Project {
 }
 
 export const TYPOLOGIES = [
+  'Urban Design',
   'Residential',
   'Commercial',
   'Hospitality',
@@ -38,6 +39,34 @@ export const LOCATIONS = [
 ] as const;
 
 export const PROJECTS: Project[] = [
+  {
+    id: 'redevelopment-of-rameshwar-garden',
+    title: 'Redevelopment of Rameshwar Garden',
+    slug: 'redevelopment-of-rameshwar-garden',
+    typology: 'Urban Design',
+    location: 'Mumbai',
+    year: '2023',
+    area: '1,122.56 sq.m',
+    status: 'Completed',
+    client: 'Maharashtra Housing & Area Development Authority (MHADA)',
+    leadArchitects: ['Ar. Shubham Goregaonkar', 'Ar. Aamna Bhurani'],
+    summary: 'Situated within the residential neighbourhood of Yogi Nagar in Borivali (West), this park serves recreation and connection to nature for all age groups.',
+    description: [
+      'Situated within a residential neighbourhood of Yogi Nagar in Borivali (West), this park serves the purpose of recreation and connection to nature. Designed for walking, jogging, exercising, playing, or simply sitting, the park facilitates inclusive spaces for all age groups.',
+      'The design of the park was carved along existing lines, preserving the large number of mature trees lining the edges while maintaining an ecologically sensitive balance between green cover and built interventions.',
+      'Commissioned by Maharashtra Housing & Area Development Authority (MHADA) and completed over 5 months (August 2023 – December 2023) at an approximate cost of 3 Crores, the project was designed by Studio De.PTH in collaboration with Landscape Architect EP+LA Studio LLP and executed by Contractor Aarya Enterprises.'
+    ],
+    features: [
+      'Shaded spaces with preserved existing trees and pergolas over seating',
+      'Inclusive spaces designed for all age groups',
+      'Ecologically sensitive ratio of green cover and built elements',
+      'Well-lit pathways and seating zones with dedicated lighting provision'
+    ],
+    mainImage: '/projects/project-rameshwar-garden.jpg',
+    gallery: [
+      '/projects/project-rameshwar-garden.jpg'
+    ]
+  },
   {
     id: 'monolith-pavilion',
     title: 'The Monolith Pavilion',
